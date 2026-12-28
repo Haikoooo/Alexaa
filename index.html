@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07152f">
+  <title>Para Alexa 💙</title>
+  <link rel="icon" href="assets/luna.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/botanica.css">
+  <link rel="stylesheet" href="css/carta.css">
+  <script defer src="js/noche.js"></script>
+  <script defer src="js/flores.js"></script>
+  <script defer src="js/pregunta.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body data-escena="noche">
+  <div id="paisaje" aria-hidden="true">
+    <canvas id="cielo"></canvas>
+    <div id="luna"></div>
+    <div id="bruma"></div>
+  </div>
+  <canvas id="luces" aria-hidden="true"></canvas>
+  <header>
+    <div class="dedicatoria">
+      <svg viewBox="0 0 36 37" aria-hidden="true" fill="currentColor">
+        <path d="M13 4C14 17 16 19 26 20C16 21 14 23 13 36C12 23 10 21 0 20C10 19 12 17 13 4M27 0Q27 8 34 8Q27 9 27 17Q26 9 20 8Q26 8 27 0M28 24Q28 29 33 29Q28 30 28 35Q27 30 23 29Q27 29 28 24"/>
+      </svg>Para Alexa
+    </div>
+    <div id="musica">
+      <button id="cancion" type="button" aria-expanded="false" aria-controls="player">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 10v4m4.5-9v14M12 2v20m4.5-15v10M21 9v6"/></svg>
+        Nuestra canción
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+      </button>
+      <div id="player" hidden>
+        <div id="embed"></div>
+        <a href="https://open.spotify.com/track/3AIVCSqTfDX9NxStqhi80S?si=JZRLAyUBRRuiSJ4zuaPgpg&amp;utm_source=copy-link&amp;sci=spotify%3Acard-config%3A3cU8b62iANJ06ur3n9HK0w" target="_blank" rel="noopener noreferrer">Abrir en Spotify ↗</a>
+        <button type="button" id="cerrar">Cerrar</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="noche" class="escena" aria-labelledby="inicio" tabindex="-1">
+      <div id="orilla" class="jardin" aria-hidden="true"></div>
+      <div class="portada">
+        <h1 id="inicio" class="entrar">Para alguien <em>muy especial...</em></h1>
+        <p class="entrar">Hay algo que llevo tiempo queriendo decirte</p>
+        <button id="descubrir" class="boton entrar">Descubrir sorpresa <span class="corazon">💙</span></button>
+      </div>
+    </section>
+    <section id="flores" class="escena" aria-labelledby="regalo" hidden tabindex="-1">
+      <div id="campo" class="jardin" aria-hidden="true"></div>
+      <div class="mensaje" id="ramo" hidden>
+        <h2 id="regalo">Quería regalarte algo bonito,<br><em>aunque sea de esta manera. <span class="corazon">💙</span></em></h2>
+        <button id="continuar" class="boton">Continuar <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+    <section id="carta" class="escena" aria-label="Una carta para Alexa" hidden tabindex="-1">
+      <button id="abrir" aria-label="Abrir la carta">
+        <span class="sobre">
+          <span class="solapa"></span>
+          <span class="hoja"></span>
+          <span class="bolsillo"></span>
+          <span class="ramita" aria-hidden="true"></span>
+          <span class="sello" aria-hidden="true">A</span>
+        </span>
+        <span class="pista">Toca el sobre para abrirlo</span>
+      </button>
+      <div id="lectura" role="region" aria-label="Leer la carta" tabindex="0" hidden>
+        <article>
+          <h2>Oh, querida Alexa... 💙</h2>
+          <p>En este tan poco tiempo que llevamos conociéndonos, jamás imaginé que llegarías a convertirte en alguien tan importante para mí.</p>
+          <p>Es curioso pensar que todo comenzó con una simple coincidencia en Tinder. Entre tantas personas, tantos perfiles y tantas historias, terminaste siendo tú quien llamó mi atención. Y pensar que ni siquiera estamos en el mismo país, pero aun así la vida encontró la manera de cruzar nuestros caminos.</p>
+          <p>Desde nuestras primeras conversaciones sentí que había algo especial contigo. No sé cómo explicarlo, pero hablar contigo se volvió algo que esperaba con ilusión. Me encanta conocerte un poquito más cada día, descubrir tus gustos, compartir nuestras tonterías, jugar juntos y reírnos por cualquier cosa.</p>
+          <p>Quizás para otras personas sea muy poco tiempo, pero para mí ha sido suficiente para darme cuenta de lo mucho que significas.</p>
+          <p>No voy a mentirte, Alexa, te has metido en mi corazón de una manera que no esperaba. Me haces feliz incluso estando lejos, y muchas veces me descubro sonriendo simplemente por recordar algo que hablamos.</p>
+          <p>Me encantaría poder acortar esa distancia, abrazarte y decirte todo esto mirándote a los ojos, en lugar de escribirlo detrás de una pantalla.</p>
+          <p>No sé qué nos espera más adelante, pero me gustaría seguir compartiendo días contigo, seguir conociéndote, jugar muchas más partidas y crear recuerdos que algún día podamos recordar juntos.</p>
+          <p>Quiero que sepas que lo que siento por ti es sincero. No eres una persona más que apareció en mi vida. Eres alguien que quiero cuidar, valorar y hacer feliz.</p>
+          <p>Te amo muchísimo, Alexa. Y aunque quizás estas palabras no alcancen para explicar todo lo que siento, quería que al menos supieras lo importante que eres para mí.</p>
+          <p>Gracias por haber coincidido conmigo entre tantas personas. Si algo tengo claro, es que me alegra muchísimo haberte encontrado.</p>
+        </article>
+        <button id="seguir" class="boton">Continuar <span class="corazon">💙</span></button>
+      </div>
+    </section>
+    <section id="final" class="escena" aria-label="La última pregunta" hidden tabindex="-1">
+      <div id="marco" class="jardin" aria-hidden="true"></div>
+      <div id="fiesta" class="jardin" aria-hidden="true"></div>
+      <div class="mensaje" id="antes">
+        <h2>Y todavía tengo algo más<br><em>que preguntarte...</em></h2>
+        <button class="boton" id="revelar">Ver mi última pregunta <span class="corazon">💙</span></button>
+      </div>
+      <div class="mensaje" id="pregunta" hidden>
+        <h2 tabindex="-1">Quiero ser tu novio,<br><em>¿me darías la oportunidad?</em></h2>
+        <div class="opciones">
+          <button id="si" class="boton">SÍ <span class="corazon">💙</span></button>
+          <button id="no" aria-label="No"><svg viewBox="0 0 152 74" aria-hidden="true"></svg></button>
+        </div>
+      </div>
+      <div class="mensaje" id="respuesta" hidden>
+        <h2 id="feliz" tabindex="-1" hidden>Me acabas de hacer<br><em>la persona más feliz. <span class="corazon">💙</span></em></h2>
+        <h2 id="gracias" tabindex="-1" hidden>Gracias por tu sinceridad, <em>Alexa.</em></h2>
+        <button class="repetir" id="repetir">↻ &nbsp; Volver al inicio</button>
+      </div>
+    </section>
+  </main>
+  <div id="pasos" role="img" aria-label="Escena 1 de 4"><i></i><i></i><i></i><i></i></div>
+</body>
+</html>
